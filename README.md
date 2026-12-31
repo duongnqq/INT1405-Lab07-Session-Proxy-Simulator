@@ -139,24 +139,14 @@ Xem chi tiết kiến trúc, toán học `VectorClock`, lưu ý thứ tự bán 
 
 ### 6. Ảnh chụp màn hình minh chứng (Screenshots)
 
-Thư mục [`screenshots/`](screenshots/) dành để lưu ảnh chụp màn hình terminal thực tế sau khi chạy:
-
-| File ảnh | Lệnh cần chụp | Nội dung minh chứng |
-| :--- | :--- | :--- |
-| `screenshots/01_ryw_slide38.png` | `python main.py --scenario ryw` | Trace Read-Your-Writes khớp Slide 38 |
-| `screenshots/02_all_scenarios.png` | `python main.py` | Toàn bộ 4 kịch bản (RYW, MR, Baseline Anomaly, Stall & Recovery) |
-| `screenshots/03_self_tests.png` | `python main.py --test` | Kết quả `10/10 tests PASSED!` |
-
-<!-- Sau khi lưu ảnh vào screenshots/, bỏ dấu comment dưới đây và push lên GitHub:
-#### 6.1. Kịch bản Read-Your-Writes (Slide 38)
+#### 6.1. Kịch bản Read-Your-Writes khớp Slide 38 (`python main.py --scenario ryw`)
 ![RYW Slide 38 Trace](screenshots/01_ryw_slide38.png)
 
-#### 6.2. Toàn bộ 4 kịch bản mô phỏng
+#### 6.2. Toàn bộ 4 kịch bản mô phỏng (`python main.py`)
 ![All Scenarios](screenshots/02_all_scenarios.png)
 
-#### 6.3. Kết quả kiểm thử tự động (10/10 PASS)
+#### 6.3. Kết quả kiểm thử tự động (`python main.py --test` — 10/10 PASS)
 ![Self Tests](screenshots/03_self_tests.png)
--->
 
 ---
 
